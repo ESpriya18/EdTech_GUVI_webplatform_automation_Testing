@@ -1,0 +1,6 @@
+{
+  "base_url": "https://www.guvi.in",
+  "browser": "chrome",
+  "implicit_wait": 10,
+  "explicit_wait": 20
+}

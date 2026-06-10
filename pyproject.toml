@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "guvi-automation-framework"
+version = "1.0.0"
+description = "Automation Framework for GUVI Website"
+authors = ["Shunmugapriya E"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+selenium = "^4.22.0"
+pytest = "^8.2.2"
+allure-pytest = "^2.13.5"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

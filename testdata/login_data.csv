@@ -1,0 +1,4 @@
+email,password,result
+aespriya@gmail.com,Guvi*hcl@1110,success
+invaliduser@gmail.com,wrong123,failure
+test@gmail.com,test123,failure

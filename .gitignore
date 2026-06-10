@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Python Cache
+__pycache__/
+.pytest_cache/
+
+# Logs
+logs/*.log
+
+# Screenshots
+screenshots/*.png
+
+# Allure Reports
+reports/allure-results/
+reports/allure-report/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
